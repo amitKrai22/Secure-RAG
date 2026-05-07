@@ -1,0 +1,6 @@
+{
+  "name": "Secure RAG Architect",
+  "description": "A RAG (Retrieval-Augmented Generation) system designed with multi-layered defenses against prompt injection attacks, featuring input filtering, structural sandboxing, and output validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
